@@ -1,0 +1,21 @@
+employee_id,name,department,status
+E001,Employee A,Production,Active
+E002,Employee B,Production,Active
+E003,Employee C,Production,Active
+E004,Employee D,Production,Active
+E005,Employee E,Production,Active
+E006,Employee F,Production,Active
+E007,Employee G,Production,Active
+E008,Employee H,Production,Active
+E009,Employee I,Quality,Active
+E010,Employee J,Quality,Active
+E011,Employee K,Quality,Active
+E012,Employee L,Quality,Active
+E013,Employee M,Warehouse,Active
+E014,Employee N,Warehouse,Active
+E015,Employee O,Warehouse,Active
+E016,Employee P,Warehouse,Active
+E017,Employee Q,HR,Active
+E018,Employee R,HR,Active
+E019,Employee S,IT,Active
+E020,Employee T,IT,Active
