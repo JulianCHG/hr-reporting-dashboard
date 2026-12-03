@@ -2,6 +2,8 @@
 
 An Excel model that turns one attendance export into the regular HR reports: overtime, work hours, and leave and absence, for the weekly, monthly and quarterly reporting cycle.
 
+> **Data notice:** All names, IDs, hours, leave figures and company details in this repo are fictional sample data created for this demo. No real employee, candidate or company data is included. The tool was rebuilt from scratch to show the method, in line with data-protection practice (e.g. PDPA).
+
 > **Sample only.** Everything in this repository is invented: the company (Harbour Plant Pte Ltd), the 20 employees (Employee A-T, IDs E001-E020) and every hour and leave day. Sample period: January-March 2026 weekdays.
 
 ## Problem
